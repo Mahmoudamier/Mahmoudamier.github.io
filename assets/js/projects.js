@@ -258,6 +258,15 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Desktop App", ar: "تطبيق سطح مكتب" },
       url: "https://github.com/Mahmoudamier/naqsh-desktop"
+    },
+    {
+      title: { en: "Muntaqa", ar: "مُنتقى" },
+      description: {
+        en: "A private, offline short-video library for Android that turns the videos already on your phone into a calm vertical feed — no accounts, no internet, and no ads, with Arabic and English support.",
+        ar: "مكتبة فيديوهات قصيرة خاصة تعمل دون اتصال على أندرويد، تحوّل الفيديوهات الموجودة على هاتفك إلى خلاصة عمودية مريحة — بدون حسابات أو إنترنت أو إعلانات، مع دعم العربية والإنجليزية."
+      },
+      category: { en: "Android App", ar: "تطبيق أندرويد" },
+      url: "https://github.com/Mahmoudamier/Muntaqa"
     }
   ]
 };
