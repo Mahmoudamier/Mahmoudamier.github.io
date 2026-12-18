@@ -102,7 +102,7 @@ window.SITE_I18N = {
         fallback: "Preview unavailable"
       },
       built: {
-        label: "Built",
+        label: "Built (Vibe Coding)",
         sub: "Software & Applications",
         link: "GitHub profile",
         linkAria: "View GitHub profile",
@@ -225,7 +225,7 @@ window.SITE_I18N = {
         fallback: "المعاينة غير متاحة"
       },
       built: {
-        label: "برمجة",
+        label: "برمجة (Vibe Coding)",
         sub: "تطبيقات وبرمجيات",
         link: "الملف على GitHub",
         linkAria: "عرض الملف الشخصي على GitHub",
