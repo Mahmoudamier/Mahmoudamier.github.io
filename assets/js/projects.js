@@ -267,6 +267,15 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Android App", ar: "تطبيق أندرويد" },
       url: "https://github.com/Mahmoudamier/Muntaqa"
+    },
+    {
+      title: { en: "Mudhakker", ar: "مُذَكِّر" },
+      description: {
+        en: "A calm dhikr reminder companion for the Windows desktop, with floating non-focus-stealing notifications, a verified azkar library, and a personal widget — fully offline.",
+        ar: "رفيق هادئ لتذكيرك بذكر الله على سطح مكتب Windows، بإشعارات عائمة لا تسرق التركيز، ومكتبة أذكار موثّقة، وويدجت شخصية — يعمل دون اتصال بالإنترنت."
+      },
+      category: { en: "Windows App", ar: "تطبيق ويندوز" },
+      url: "https://github.com/Mahmoudamier/Mudhakker"
     }
   ]
 };
