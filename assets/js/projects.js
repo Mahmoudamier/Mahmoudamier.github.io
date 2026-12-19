@@ -161,13 +161,13 @@ window.SITE_PROJECTS = {
 
   built: [
     {
-      title: { en: "Ranna — Automatic Calling", ar: "رَنّة — الاتصال التلقائي" },
+      title: { en: "Iqaz — Automatic Calling", ar: "إيقاظ — الاتصال التلقائي" },
       description: {
-        en: "An Android app that automates daily call lists, with contact groups by ring duration, speaker control, and Arabic and English support.",
-        ar: "تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا، مع تقسيم جهات الاتصال إلى مجموعات حسب مدة الرنين، والتحكم في مكبر الصوت، ودعم اللغتين العربية والإنجليزية."
+        en: "An Android app that automates daily call lists, with short-ring and full-ring contact groups, call scheduling, speaker control, and Arabic and English support.",
+        ar: "تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا، مع مجموعتي رنين قصير وكامل وجدولة اتصالات، والتحكم في مكبر الصوت، ودعم العربية والإنجليزية."
       },
       category: { en: "Android App", ar: "تطبيق أندرويد" },
-      url: "https://github.com/Mahmoudamier/Ranna-Automatic-Calling"
+      url: "https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"
     },
     {
       title: { en: "Mihrab", ar: "مِحراب" },
