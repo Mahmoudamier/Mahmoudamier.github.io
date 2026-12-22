@@ -276,6 +276,15 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Windows App", ar: "تطبيق ويندوز" },
       url: "https://github.com/Mahmoudamier/Mudhakker"
+    },
+    {
+      title: { en: "Fahrasa — Link Indexing", ar: "فهرسة — Link Indexing" },
+      description: {
+        en: "Turns a YouTube playlist, a Telegram post range, or hand-picked links into a numbered list with each lesson's link inside its title — ready to paste into Telegram. Available for Windows and macOS (Apple Silicon and Intel), with inline title editing, drag-to-reorder, a Telegram-style preview, custom emoji numbering, and TXT/CSV/Markdown export.",
+        ar: "يحوّل قائمة تشغيل يوتيوب أو سلسلة منشورات تيليجرام أو روابط مختارة إلى قائمة مرقّمة، رابط كل درس فيها داخل عنوانه — جاهزة للصق في تيليجرام. متاح لويندوز وماك (Apple Silicon وIntel)، مع تحرير العناوين مباشرة، وإعادة الترتيب بالسحب، ومعاينة بشكل رسالة تيليجرام، وترقيم مخصص بالإيموجي، وتصدير TXT وCSV وMarkdown."
+      },
+      category: { en: "Cross-platform App", ar: "تطبيق متعدد المنصات" },
+      url: "https://github.com/Mahmoudamier/fahrasa"
     }
   ]
 };
