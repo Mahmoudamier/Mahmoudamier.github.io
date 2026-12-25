@@ -101,7 +101,8 @@ window.SITE_I18N = {
         view: "View on Behance",
         fallback: "Preview unavailable",
         filterMobile: "Mobile Apps",
-        filterWebsites: "Websites"
+        filterWebsites: "Websites",
+        filterAria: "Filter designed projects by type"
       },
       built: {
         label: "Built (Vibe Coding)",
@@ -110,9 +111,11 @@ window.SITE_I18N = {
         linkAria: "View GitHub profile",
         listAria: "Built projects",
         filterApps: "Apps",
-        filterExtensions: "Extensions"
+        filterExtensions: "Extensions",
+        filterAria: "Filter built projects by type"
       },
-      count: "{n} projects"
+      count: "{n} projects",
+      empty: "No projects in this category yet."
     },
     contact: {
       eyebrow: "05 — Contact",
@@ -228,7 +231,8 @@ window.SITE_I18N = {
         view: "عرض على Behance",
         fallback: "المعاينة غير متاحة",
         filterMobile: "تطبيقات الموبايل",
-        filterWebsites: "المواقع"
+        filterWebsites: "المواقع",
+        filterAria: "تصفية المشاريع المصممة حسب النوع"
       },
       built: {
         label: "برمجة (Vibe Coding)",
@@ -237,9 +241,11 @@ window.SITE_I18N = {
         linkAria: "عرض الملف الشخصي على GitHub",
         listAria: "المشاريع المبنية",
         filterApps: "التطبيقات",
-        filterExtensions: "الإكستنشنز"
+        filterExtensions: "الإكستنشنز",
+        filterAria: "تصفية المشاريع المبنية حسب النوع"
       },
-      count: "{n} مشروعًا"
+      count: "{n} مشروعًا",
+      empty: "لا توجد مشاريع في هذا التصنيف حاليًا."
     },
     contact: {
       eyebrow: "05 — تواصل",

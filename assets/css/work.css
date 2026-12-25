@@ -1,0 +1,643 @@
+/* ==========================================================================
+   Mahmoud Amier — Personal Website · Work & certifications
+   --------------------------------------------------------------------------
+   Certification cards, project filters, the Built list and the Designed
+   gallery (covers, fallback, empty state and mobile layout).
+   ========================================================================== */
+
+/* ==========================================================================
+   Certifications
+   ========================================================================== */
+/* Auto-filling grid: 3 columns on desktop, 2 on tablets, 1 on phones. */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
+  margin-top: clamp(2rem, 4vw, 2.75rem);
+}
+
+.cert-item {
+  display: flex;
+}
+
+.cert-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+}
+
+/* Certificates are shown whole inside a uniform 4:3 frame (never cropped).
+   The frame is a button: clicking it opens the certificate lightbox. */
+.cert-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  aspect-ratio: 4 / 3;
+  background: var(--bg);
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  overflow: hidden;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.cert-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.5s var(--ease);
+}
+
+@media (hover: hover) {
+  .cert-thumb:hover img {
+    transform: scale(1.03);
+  }
+}
+
+.cert-thumb:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+
+.cert-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.3rem;
+  padding: 1rem clamp(1rem, 1.7vw, 1.3rem) 1.15rem;
+}
+
+.cert-title {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.22rem, 1.6vw, 1.4rem);
+  font-weight: 400;
+  line-height: 1.24;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+html[lang="ar"] .cert-title {
+  font-size: clamp(1.05rem, 1.35vw, 1.16rem);
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.cert-meta {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+/* ==========================================================================
+   Selected projects
+   ========================================================================== */
+.work-group {
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+}
+
+.group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.85rem 1.5rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.group-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.9rem;
+}
+
+.group-title {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.4vw, 2.55rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+html[lang="ar"] .group-title {
+  font-size: clamp(1.6rem, 2.8vw, 2rem);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.group-sub {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+html[lang="ar"] .group-sub {
+  font-size: 0.86rem;
+  font-weight: 500;
+}
+
+.group-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.group-count {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.built-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 1.15rem 0 1.35rem;
+}
+
+.built-filter {
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.5rem 1.15rem;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.built-filter:hover {
+  color: var(--text);
+  border-color: var(--text);
+}
+
+.built-filter.is-active {
+  color: var(--bg);
+  background: var(--text);
+  border-color: var(--text);
+}
+
+.built-filter:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+.project-list {
+  border-bottom: 1px solid var(--border);
+}
+
+.project-item + .project-item {
+  border-top: 1px solid var(--border);
+}
+
+.project-link {
+  display: grid;
+  grid-template-columns: 2.1rem minmax(0, 1fr) auto 1.15rem;
+  align-items: center;
+  column-gap: 1.25rem;
+  margin-inline: -0.75rem;
+  padding: 1.35rem 0.75rem;
+  border-radius: 4px;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.25s ease;
+}
+
+.project-link:hover {
+  background: var(--surface);
+}
+
+.project-link:focus-visible {
+  outline-offset: -2px;
+  background: var(--surface);
+}
+
+.project-index {
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.4;
+  letter-spacing: 0.03em;
+}
+
+html[lang="ar"] .project-index {
+  font-weight: 500;
+}
+
+.project-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.project-title {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.1vw, 1.62rem);
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -0.005em;
+  transition: color 0.2s ease;
+}
+
+html[lang="ar"] .project-title {
+  font-size: clamp(1.12rem, 1.75vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.project-desc {
+  max-width: 64ch;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.62;
+}
+
+.project-cat {
+  justify-self: end;
+  padding: 0.34rem 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  line-height: 1.4;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+html[lang="ar"] .project-cat {
+  font-size: 0.74rem;
+  font-weight: 500;
+}
+
+.project-arrow {
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  transition: color 0.2s ease, transform 0.3s var(--ease);
+}
+
+.project-arrow .icon-external {
+  width: 16px;
+  height: 16px;
+}
+
+.project-link:hover .project-title,
+.project-link:focus-visible .project-title {
+  color: var(--accent);
+}
+
+.project-link:hover .project-cat,
+.project-link:focus-visible .project-cat {
+  border-color: var(--border-strong);
+  color: var(--text-soft);
+}
+
+.project-link:hover .project-arrow,
+.project-link:focus-visible .project-arrow {
+  color: var(--accent);
+  transform: translate(2px, -2px);
+}
+
+html[dir="rtl"] .project-link:hover .project-arrow,
+html[dir="rtl"] .project-link:focus-visible .project-arrow {
+  transform: translate(-2px, -2px);
+}
+
+/* Designed — Behance thumbnail gallery
+   Each card is a single link: the cover image, title and description all open
+   the project's Behance page in a new tab. Covers share a 16:10 ratio. */
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.6rem, 3.2vw, 2.5rem) clamp(1.25rem, 2.4vw, 1.85rem);
+  padding-top: clamp(1.5rem, 3vw, 2.1rem);
+  border-bottom: 0;
+}
+
+.project-gallery .project-item + .project-item {
+  border-top: 0;
+}
+
+/* The card itself is the surface: one soft shadow sits behind the whole card
+   (cover + text), with the cover clipped to the card's rounded top corners. */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  transition: border-color 0.35s ease, box-shadow 0.45s var(--ease), background-color 0.35s ease;
+}
+
+.project-thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--surface-hover);
+}
+
+.project-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.75s var(--ease);
+}
+
+.project-thumb img.is-top {
+  object-position: center top;
+}
+
+/* Hover effects only on devices that truly hover (avoids sticky states on touch). */
+@media (hover: hover) {
+  .project-card:hover {
+    border-color: var(--border-strong);
+    box-shadow: var(--card-shadow-hover);
+  }
+
+  .project-card:hover .project-thumb img {
+    transform: scale(1.04);
+  }
+}
+
+/* Keyboard focus and touch press share the same feedback as hover. */
+.project-card:focus-visible,
+.project-card:active {
+  border-color: var(--border-strong);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.project-card:focus-visible .project-thumb img {
+  transform: scale(1.04);
+}
+
+.project-card:active .project-thumb img {
+  transform: scale(1.02);
+}
+
+.project-card:focus-visible {
+  outline-offset: 4px;
+}
+
+/* Fade the cover in once it has loaded (never hides the image if JS fails). */
+.project-thumb.is-loaded img {
+  animation: thumb-in 0.7s var(--ease);
+}
+
+@keyframes thumb-in {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Clean fallback when a cover image cannot be loaded */
+.project-thumb-fallback {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 1.25rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.project-thumb-fallback svg {
+  width: 22px;
+  height: 22px;
+  color: var(--accent);
+}
+
+.project-thumb.is-missing img {
+  display: none;
+}
+
+.project-thumb.is-missing .project-thumb-fallback {
+  display: flex;
+}
+
+html[lang="ar"] .project-thumb-fallback {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.project-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.5rem;
+  padding: 1.05rem clamp(1rem, 1.7vw, 1.3rem) clamp(1.1rem, 1.8vw, 1.35rem);
+}
+
+.project-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  margin-bottom: 0.15rem;
+}
+
+.project-card-meta .project-index {
+  font-size: 0.9rem;
+}
+
+.project-card-meta .project-cat {
+  font-size: 0.62rem;
+  padding: 0.28rem 0.62rem;
+}
+
+html[lang="ar"] .project-card-meta .project-cat {
+  font-size: 0.72rem;
+}
+
+.project-card .project-title {
+  font-size: clamp(1.3rem, 1.9vw, 1.55rem);
+  line-height: 1.24;
+}
+
+html[lang="ar"] .project-card .project-title {
+  font-size: clamp(1.08rem, 1.6vw, 1.24rem);
+  line-height: 1.6;
+}
+
+.project-card .project-desc {
+  max-width: 52ch;
+  font-size: 0.88rem;
+}
+
+.project-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: auto;
+  padding-top: 0.9rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.project-card-cta .icon-external {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.3s var(--ease);
+}
+
+html[lang="ar"] .project-card-cta {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.project-card:focus-visible .project-title,
+.project-card:focus-visible .project-card-cta,
+.project-card:active .project-title,
+.project-card:active .project-card-cta {
+  color: var(--accent);
+}
+
+.project-card:focus-visible .project-cat,
+.project-card:active .project-cat {
+  border-color: var(--border-strong);
+  color: var(--text-soft);
+}
+
+.project-card:focus-visible .project-card-cta .icon-external,
+.project-card:active .project-card-cta .icon-external {
+  transform: translate(2px, -2px);
+}
+
+html[dir="rtl"] .project-card:focus-visible .project-card-cta .icon-external,
+html[dir="rtl"] .project-card:active .project-card-cta .icon-external {
+  transform: scaleX(-1) translate(2px, -2px);
+}
+
+@media (hover: hover) {
+  .project-card:hover .project-title,
+  .project-card:hover .project-card-cta {
+    color: var(--accent);
+  }
+
+  .project-card:hover .project-cat {
+    border-color: var(--border-strong);
+    color: var(--text-soft);
+  }
+
+  .project-card:hover .project-card-cta .icon-external {
+    transform: translate(2px, -2px);
+  }
+
+  html[dir="rtl"] .project-card:hover .project-card-cta .icon-external {
+    transform: scaleX(-1) translate(2px, -2px);
+  }
+}
+/* Empty filter result: a quiet row inside the list or gallery. */
+.empty-state {
+  padding: 1.6rem 0.75rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.project-gallery .empty-state {
+  grid-column: 1 / -1;
+}
+
+/* Mobile layout for the work groups */
+@media (max-width: 760px) {
+  .group-meta {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .project-gallery {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .project-link {
+    grid-template-columns: minmax(0, 1fr) 1.1rem;
+    grid-template-areas:
+      "main arrow"
+      "cat cat";
+    row-gap: 0.7rem;
+    column-gap: 1rem;
+    margin-inline: -0.6rem;
+    padding: 1.25rem 0.6rem;
+  }
+
+  .project-index {
+    display: none;
+  }
+
+  .project-main {
+    grid-area: main;
+  }
+
+  .project-arrow {
+    grid-area: arrow;
+    align-self: start;
+    margin-top: 0.35rem;
+  }
+
+  .project-cat {
+    grid-area: cat;
+    justify-self: start;
+    white-space: normal;
+  }
+
+  .project-desc {
+    max-width: none;
+  }
+}

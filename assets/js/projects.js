@@ -4,11 +4,16 @@
    Every project shown on the page comes from this file.
 
    To add a project, copy one block and edit:
-     title       -> { en: "...", ar: "..." }
-     description -> { en: "...", ar: "..." }
-     category    -> { en: "...", ar: "..." }
-     image       -> path to the cover image (designed projects only)
-     url         -> the public link (opens in a new tab)
+     title         -> { en: "...", ar: "..." }
+     description   -> { en: "...", ar: "..." }
+     category      -> { en: "...", ar: "..." }
+     image         -> path to the cover image (designed projects only)
+     imagePosition -> "top" (optional, designed only) keeps the top of the
+                      cover in frame when the key artwork sits at the top
+     type          -> which filter shows the project:
+                        designed: "mobile" | "website"
+                        built:    "app"    | "extension"
+     url           -> the public link (opens in a new tab)
 
    "designed" projects appear under "Designed — UI/UX Projects" (Behance) as
    a thumbnail gallery. Each cover is the original thumbnail from its Behance
@@ -17,6 +22,7 @@
    imagePosition: "top" to anchor a cover to its top edge (used when the
    important part of the artwork sits at the top). If an image is missing,
    the card shows a clean fallback instead of a broken image.
+
    "built" projects appear under "Built — Software & Applications" (GitHub)
    as a compact list.
 
@@ -37,8 +43,6 @@ window.SITE_PROJECTS = {
       imagePosition: "top",
       type: "mobile",
 
-
-
       url: "https://www.behance.net/gallery/222029151/Food-Delivery-App-Blaban-App(-)"
     },
     {
@@ -54,8 +58,6 @@ window.SITE_PROJECTS = {
       image: "assets/img/projects/islamic-learning.webp",
       type: "website",
 
-
-
       url: "https://www.behance.net/gallery/220237895/Redesigning-an-Online-Learning-Platform-for-Islamic"
     },
     {
@@ -68,8 +70,6 @@ window.SITE_PROJECTS = {
       image: "assets/img/projects/booknest.webp",
       imagePosition: "top",
       type: "mobile",
-
-
 
       url: "https://www.behance.net/gallery/219033343/Case-Study-Hotel-Booking-App-BookNest"
     },
@@ -84,8 +84,6 @@ window.SITE_PROJECTS = {
       imagePosition: "top",
       type: "website",
 
-
-
       url: "https://www.behance.net/gallery/209104115/Ecommerce-Website-MegaZotre"
     },
     {
@@ -97,8 +95,6 @@ window.SITE_PROJECTS = {
       category: { en: "Web Design", ar: "تصميم ويب" },
       image: "assets/img/projects/toy-shop.webp",
       type: "website",
-
-
 
       url: "https://www.behance.net/gallery/206229873/E-commerce-website-(-Toy-Shop-)"
     },
@@ -113,8 +109,6 @@ window.SITE_PROJECTS = {
       imagePosition: "top",
       type: "mobile",
 
-
-
       url: "https://www.behance.net/gallery/221025951/Redesign-AliBook-"
     },
     {
@@ -126,8 +120,6 @@ window.SITE_PROJECTS = {
       category: { en: "Dashboard UI", ar: "واجهة لوحة تحكم" },
       image: "assets/img/projects/finance-dashboard.webp",
       type: "website",
-
-
 
       url: "https://www.behance.net/gallery/208077301/Dark-Mode-Finance-Dashboard"
     },
@@ -141,8 +133,6 @@ window.SITE_PROJECTS = {
       image: "assets/img/projects/saas-landing.webp",
       type: "website",
 
-
-
       url: "https://www.behance.net/gallery/206483337/Business-SaaS-Landing-Page"
     },
     {
@@ -154,8 +144,6 @@ window.SITE_PROJECTS = {
       category: { en: "Task Management App", ar: "تطبيق إدارة مهام" },
       image: "assets/img/projects/taskflow.webp",
       type: "mobile",
-
-
 
       url: "https://www.behance.net/gallery/213838749/TaskFlow-Smart-Task-Management"
     },
@@ -169,8 +157,6 @@ window.SITE_PROJECTS = {
       image: "assets/img/projects/grocery-app.webp",
       type: "mobile",
 
-
-
       url: "https://www.behance.net/gallery/207855329/Grocery-Store-App"
     },
     {
@@ -183,8 +169,6 @@ window.SITE_PROJECTS = {
       image: "assets/img/projects/tech-ads.webp",
       imagePosition: "top",
       type: "website",
-
-
 
       url: "https://www.behance.net/gallery/234011019/Creative-Tech-Ads-Collection"
     },
@@ -201,8 +185,6 @@ window.SITE_PROJECTS = {
       image: "assets/img/projects/uxgate-audit.webp",
       type: "website",
 
-
-
       url: "https://www.behance.net/gallery/206782365/UX-Improvement-Heuristic-Analysis-of-UXGate-Website"
     }
   ],
@@ -216,7 +198,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Android App", ar: "تطبيق أندرويد" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"
     },
     {
@@ -227,7 +208,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Windows App", ar: "تطبيق ويندوز" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/mihrab"
     },
     {
@@ -238,7 +218,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Desktop App", ar: "تطبيق سطح مكتب" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/rasd"
     },
     {
@@ -249,7 +228,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Cross-platform App", ar: "تطبيق متعدد المنصات" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/LinkToClip"
     },
     {
@@ -260,7 +238,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Windows App", ar: "تطبيق ويندوز" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/MediaFlow"
     },
     {
@@ -271,7 +248,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Windows Tool", ar: "أداة ويندوز" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/Kateb"
     },
     {
@@ -282,7 +258,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Windows Tool", ar: "أداة ويندوز" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/rakkeb"
     },
     {
@@ -293,7 +268,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Desktop App", ar: "تطبيق سطح مكتب" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/soundcloud-downloader"
     },
     {
@@ -304,7 +278,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Chrome Extension", ar: "إضافة كروم" },
       type: "extension",
-
       url: "https://github.com/Mahmoudamier/fb-bulk-delete"
     },
     {
@@ -315,7 +288,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Chrome Extension", ar: "إضافة كروم" },
       type: "extension",
-
       url: "https://github.com/Mahmoudamier/fb-comment-cleaner"
     },
     {
@@ -326,7 +298,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Desktop App", ar: "تطبيق سطح مكتب" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/naqsh-desktop"
     },
     {
@@ -337,7 +308,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Android App", ar: "تطبيق أندرويد" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/Muntaqa"
     },
     {
@@ -348,7 +318,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Windows App", ar: "تطبيق ويندوز" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/Mudhakker"
     },
     {
@@ -359,7 +328,6 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Cross-platform App", ar: "تطبيق متعدد المنصات" },
       type: "app",
-
       url: "https://github.com/Mahmoudamier/fahrasa"
     },
     {
