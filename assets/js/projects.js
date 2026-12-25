@@ -35,6 +35,10 @@ window.SITE_PROJECTS = {
       category: { en: "Mobile App", ar: "تطبيق جوال" },
       image: "assets/img/projects/blaban.webp",
       imagePosition: "top",
+      type: "mobile",
+
+
+
       url: "https://www.behance.net/gallery/222029151/Food-Delivery-App-Blaban-App(-)"
     },
     {
@@ -48,6 +52,10 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Web Platform", ar: "منصة ويب" },
       image: "assets/img/projects/islamic-learning.webp",
+      type: "website",
+
+
+
       url: "https://www.behance.net/gallery/220237895/Redesigning-an-Online-Learning-Platform-for-Islamic"
     },
     {
@@ -59,6 +67,10 @@ window.SITE_PROJECTS = {
       category: { en: "Case Study", ar: "دراسة حالة" },
       image: "assets/img/projects/booknest.webp",
       imagePosition: "top",
+      type: "mobile",
+
+
+
       url: "https://www.behance.net/gallery/219033343/Case-Study-Hotel-Booking-App-BookNest"
     },
     {
@@ -70,6 +82,10 @@ window.SITE_PROJECTS = {
       category: { en: "Web Design", ar: "تصميم ويب" },
       image: "assets/img/projects/megazotre.webp",
       imagePosition: "top",
+      type: "website",
+
+
+
       url: "https://www.behance.net/gallery/209104115/Ecommerce-Website-MegaZotre"
     },
     {
@@ -80,6 +96,10 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Web Design", ar: "تصميم ويب" },
       image: "assets/img/projects/toy-shop.webp",
+      type: "website",
+
+
+
       url: "https://www.behance.net/gallery/206229873/E-commerce-website-(-Toy-Shop-)"
     },
     {
@@ -91,6 +111,10 @@ window.SITE_PROJECTS = {
       category: { en: "Mobile App", ar: "تطبيق جوال" },
       image: "assets/img/projects/alibook.webp",
       imagePosition: "top",
+      type: "mobile",
+
+
+
       url: "https://www.behance.net/gallery/221025951/Redesign-AliBook-"
     },
     {
@@ -101,6 +125,10 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Dashboard UI", ar: "واجهة لوحة تحكم" },
       image: "assets/img/projects/finance-dashboard.webp",
+      type: "website",
+
+
+
       url: "https://www.behance.net/gallery/208077301/Dark-Mode-Finance-Dashboard"
     },
     {
@@ -111,6 +139,10 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Landing Page", ar: "صفحة هبوط" },
       image: "assets/img/projects/saas-landing.webp",
+      type: "website",
+
+
+
       url: "https://www.behance.net/gallery/206483337/Business-SaaS-Landing-Page"
     },
     {
@@ -121,6 +153,10 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Task Management App", ar: "تطبيق إدارة مهام" },
       image: "assets/img/projects/taskflow.webp",
+      type: "mobile",
+
+
+
       url: "https://www.behance.net/gallery/213838749/TaskFlow-Smart-Task-Management"
     },
     {
@@ -131,6 +167,10 @@ window.SITE_PROJECTS = {
       },
       category: { en: "Mobile App", ar: "تطبيق جوال" },
       image: "assets/img/projects/grocery-app.webp",
+      type: "mobile",
+
+
+
       url: "https://www.behance.net/gallery/207855329/Grocery-Store-App"
     },
     {
@@ -142,6 +182,10 @@ window.SITE_PROJECTS = {
       category: { en: "Graphic & Ad Design", ar: "تصميم جرافيك وإعلانات" },
       image: "assets/img/projects/tech-ads.webp",
       imagePosition: "top",
+      type: "website",
+
+
+
       url: "https://www.behance.net/gallery/234011019/Creative-Tech-Ads-Collection"
     },
     {
@@ -155,6 +199,10 @@ window.SITE_PROJECTS = {
       },
       category: { en: "UX Research", ar: "أبحاث تجربة المستخدم" },
       image: "assets/img/projects/uxgate-audit.webp",
+      type: "website",
+
+
+
       url: "https://www.behance.net/gallery/206782365/UX-Improvement-Heuristic-Analysis-of-UXGate-Website"
     }
   ],

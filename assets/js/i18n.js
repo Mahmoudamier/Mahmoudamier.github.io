@@ -99,7 +99,9 @@ window.SITE_I18N = {
         linkAria: "View Behance profile",
         listAria: "Designed projects",
         view: "View on Behance",
-        fallback: "Preview unavailable"
+        fallback: "Preview unavailable",
+        filterMobile: "Mobile Apps",
+        filterWebsites: "Websites"
       },
       built: {
         label: "Built (Vibe Coding)",
@@ -224,7 +226,9 @@ window.SITE_I18N = {
         linkAria: "عرض الملف الشخصي على Behance",
         listAria: "المشاريع المصممة",
         view: "عرض على Behance",
-        fallback: "المعاينة غير متاحة"
+        fallback: "المعاينة غير متاحة",
+        filterMobile: "تطبيقات الموبايل",
+        filterWebsites: "المواقع"
       },
       built: {
         label: "برمجة (Vibe Coding)",

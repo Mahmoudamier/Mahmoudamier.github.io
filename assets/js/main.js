@@ -147,10 +147,28 @@
   }
 
   var builtFilter = "app";
+  var designedFilter = "mobile";
 
   function renderProjects(d) {
-    renderGallery("designed", PROJECTS.designed || [], d);
+    renderGallery("designed", (PROJECTS.designed || []).filter(function (item) { return item.type === designedFilter; }), d);
     renderList("built", (PROJECTS.built || []).filter(function (item) { return item.type === builtFilter; }), d);
+  }
+
+  function initDesignedFilters() {
+    var buttons = document.querySelectorAll("[data-designed-filter]");
+    if (!buttons.length) return;
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (btn.dataset.designedFilter === designedFilter) return;
+        designedFilter = btn.dataset.designedFilter;
+        buttons.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        renderProjects(dict());
+      });
+    });
   }
 
   function initBuiltFilters() {
@@ -930,6 +948,7 @@
 
   /* ------------------------------------------------------------------- init */
   initBuiltFilters();
+  initDesignedFilters();
   applyConfig();
   applyTheme(storedTheme() || root.getAttribute("data-theme") || defaultTheme(), false);
   applyLanguage(currentLang(), false);
