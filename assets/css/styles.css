@@ -1086,6 +1086,43 @@ html[lang="ar"] .group-sub {
   white-space: nowrap;
 }
 
+.built-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 1.15rem 0 1.35rem;
+}
+
+.built-filter {
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.5rem 1.15rem;
+  cursor: pointer;
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.built-filter:hover {
+  color: var(--text);
+  border-color: var(--text);
+}
+
+.built-filter.is-active {
+  color: var(--bg);
+  background: var(--text);
+  border-color: var(--text);
+}
+
+.built-filter:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
 .project-list {
   border-bottom: 1px solid var(--border);
 }

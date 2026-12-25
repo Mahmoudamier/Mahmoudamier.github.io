@@ -146,9 +146,28 @@
     }
   }
 
+  var builtFilter = "app";
+
   function renderProjects(d) {
     renderGallery("designed", PROJECTS.designed || [], d);
-    renderList("built", PROJECTS.built || [], d);
+    renderList("built", (PROJECTS.built || []).filter(function (item) { return item.type === builtFilter; }), d);
+  }
+
+  function initBuiltFilters() {
+    var buttons = document.querySelectorAll("[data-built-filter]");
+    if (!buttons.length) return;
+    buttons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (btn.dataset.builtFilter === builtFilter) return;
+        builtFilter = btn.dataset.builtFilter;
+        buttons.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        renderProjects(dict());
+      });
+    });
   }
 
   function observeReveal(el) {
@@ -910,6 +929,7 @@
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
   /* ------------------------------------------------------------------- init */
+  initBuiltFilters();
   applyConfig();
   applyTheme(storedTheme() || root.getAttribute("data-theme") || defaultTheme(), false);
   applyLanguage(currentLang(), false);

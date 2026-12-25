@@ -167,6 +167,8 @@ window.SITE_PROJECTS = {
         ar: "تطبيق أندرويد لأتمتة الاتصالات الهاتفية وتنفيذ قوائم الاتصالات اليومية تلقائيًا، مع مجموعتي رنين قصير وكامل وجدولة اتصالات، والتحكم في مكبر الصوت، ودعم العربية والإنجليزية."
       },
       category: { en: "Android App", ar: "تطبيق أندرويد" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/Iqaz-Automatic-Calling"
     },
     {
@@ -176,6 +178,8 @@ window.SITE_PROJECTS = {
         ar: "تطبيق ويندوز عربي لمواقيت الصلاة والتقويم الهجري والأذكار والمسبحة، يعمل دون اتصال بالإنترنت."
       },
       category: { en: "Windows App", ar: "تطبيق ويندوز" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/mihrab"
     },
     {
@@ -185,6 +189,8 @@ window.SITE_PROJECTS = {
         ar: "متابع قنوات يوتيوب لسطح المكتب بواجهة عربية كاملة، مع البحث والفلترة والوضع الليلي والتحديث الصامت في الخلفية."
       },
       category: { en: "Desktop App", ar: "تطبيق سطح مكتب" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/rasd"
     },
     {
@@ -194,6 +200,8 @@ window.SITE_PROJECTS = {
         ar: "تطبيق عربي لتنزيل الوسائط من يوتيوب وفيسبوك وإنستغرام وتيك توك وإكس، متاح لأندرويد وويندوز وماك ولينكس."
       },
       category: { en: "Cross-platform App", ar: "تطبيق متعدد المنصات" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/LinkToClip"
     },
     {
@@ -203,6 +211,8 @@ window.SITE_PROJECTS = {
         ar: "منزّل فيديو وصوت وقوائم تشغيل بواجهة عربية RTL، مع yt-dlp وFFmpeg مضمّنين، يعمل مباشرة على ويندوز 10/11 بدون تثبيت."
       },
       category: { en: "Windows App", ar: "تطبيق ويندوز" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/MediaFlow"
     },
     {
@@ -212,6 +222,8 @@ window.SITE_PROJECTS = {
         ar: "أداة ويندوز تكتب نصًا عربيًا واضحًا في منتصف الصورة، بواجهة عربية، وتدعم 10 صور دفعة واحدة، بدون تثبيت أو إنترنت."
       },
       category: { en: "Windows Tool", ar: "أداة ويندوز" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/Kateb"
     },
     {
@@ -221,6 +233,8 @@ window.SITE_PROJECTS = {
         ar: "يحوّل صورة وتسجيلًا صوتيًا إلى فيديو MP4 جاهز على ويندوز، مع دمج الصوتيات واختيار الجودة."
       },
       category: { en: "Windows Tool", ar: "أداة ويندوز" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/rakkeb"
     },
     {
@@ -230,6 +244,8 @@ window.SITE_PROJECTS = {
         ar: "يحوّل روابط SoundCloud إلى ملفات MP3 بأفضل جودة تلقائيًا، مع دعم عدة روابط وقوائم تشغيل."
       },
       category: { en: "Desktop App", ar: "تطبيق سطح مكتب" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/soundcloud-downloader"
     },
     {
@@ -239,6 +255,8 @@ window.SITE_PROJECTS = {
         ar: "إضافة كروم تحذف منشورات فيسبوك القديمة تلقائيًا دفعات من 50 عبر Manage Posts، تعمل محليًا ولا ترسل أي بيانات."
       },
       category: { en: "Chrome Extension", ar: "إضافة كروم" },
+      type: "extension",
+
       url: "https://github.com/Mahmoudamier/fb-bulk-delete"
     },
     {
@@ -248,6 +266,8 @@ window.SITE_PROJECTS = {
         ar: "إضافة كروم تحذف تعليقاتك من سجل النشاطات تلقائيًا، وتعمل محليًا دون إرسال أي بيانات."
       },
       category: { en: "Chrome Extension", ar: "إضافة كروم" },
+      type: "extension",
+
       url: "https://github.com/Mahmoudamier/fb-comment-cleaner"
     },
     {
@@ -257,6 +277,8 @@ window.SITE_PROJECTS = {
         ar: "تطبيق سطح مكتب لكتابة النصوص العربية على الصور، مبني باستخدام Python وCustomTkinter."
       },
       category: { en: "Desktop App", ar: "تطبيق سطح مكتب" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/naqsh-desktop"
     },
     {
@@ -266,6 +288,8 @@ window.SITE_PROJECTS = {
         ar: "مكتبة فيديوهات قصيرة خاصة تعمل دون اتصال على أندرويد، تحوّل الفيديوهات الموجودة على هاتفك إلى خلاصة عمودية مريحة — بدون حسابات أو إنترنت أو إعلانات، مع دعم العربية والإنجليزية."
       },
       category: { en: "Android App", ar: "تطبيق أندرويد" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/Muntaqa"
     },
     {
@@ -275,6 +299,8 @@ window.SITE_PROJECTS = {
         ar: "رفيق هادئ لتذكيرك بذكر الله على سطح مكتب Windows، بإشعارات عائمة لا تسرق التركيز، ومكتبة أذكار موثّقة، وويدجت شخصية — يعمل دون اتصال بالإنترنت."
       },
       category: { en: "Windows App", ar: "تطبيق ويندوز" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/Mudhakker"
     },
     {
@@ -284,7 +310,19 @@ window.SITE_PROJECTS = {
         ar: "يحوّل قائمة تشغيل يوتيوب أو سلسلة منشورات تيليجرام أو روابط مختارة إلى قائمة مرقّمة، رابط كل درس فيها داخل عنوانه — جاهزة للصق في تيليجرام. متاح لويندوز وماك (Apple Silicon وIntel)، مع تحرير العناوين مباشرة، وإعادة الترتيب بالسحب، ومعاينة بشكل رسالة تيليجرام، وترقيم مخصص بالإيموجي، وتصدير TXT وCSV وMarkdown."
       },
       category: { en: "Cross-platform App", ar: "تطبيق متعدد المنصات" },
+      type: "app",
+
       url: "https://github.com/Mahmoudamier/fahrasa"
+    },
+    {
+      title: { en: "Facebook Comment Manager", ar: "مدير تعليقات فيسبوك" },
+      description: {
+        en: "A Manifest V3 Chrome extension that applies your chosen comment setting to every post on your Facebook Page automatically, verifying each result — with pause/resume, a configurable daily cap, and no network calls at all.",
+        ar: "إكستنشن كروم (Manifest V3) بيطبّق إعداد التعليقات اللي تختاره على كل منشورات صفحتك على فيسبوك تلقائيًا مع التحقق من كل نتيجة — مع إيقاف واستكمال، وحدّ يومي قابل للتعديل، ومن غير أي اتصال بالإنترنت."
+      },
+      category: { en: "Chrome Extension", ar: "إكستنشن كروم" },
+      type: "extension",
+      url: "https://github.com/Mahmoudamier/fb-comment-manager"
     }
   ]
 };

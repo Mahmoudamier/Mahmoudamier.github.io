@@ -106,7 +106,9 @@ window.SITE_I18N = {
         sub: "Software & Applications",
         link: "GitHub profile",
         linkAria: "View GitHub profile",
-        listAria: "Built projects"
+        listAria: "Built projects",
+        filterApps: "Apps",
+        filterExtensions: "Extensions"
       },
       count: "{n} projects"
     },
@@ -229,7 +231,9 @@ window.SITE_I18N = {
         sub: "تطبيقات وبرمجيات",
         link: "الملف على GitHub",
         linkAria: "عرض الملف الشخصي على GitHub",
-        listAria: "المشاريع المبنية"
+        listAria: "المشاريع المبنية",
+        filterApps: "التطبيقات",
+        filterExtensions: "الإكستنشنز"
       },
       count: "{n} مشروعًا"
     },
